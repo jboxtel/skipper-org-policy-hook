@@ -179,6 +179,3 @@ This is a guardrail against mistakes, not a security sandbox.
 
 Remove the two `sf-org-guard` entries under `hooks` and the related `permissions.deny` rules from your
 Claude Code `settings.json`, then delete `~/.claude/hooks/sf-org-guard` and `~/.claude/hooks/sf-org-guard.js`.
-
-Windows: untested. Claude Code on Windows runs hooks through Git Bash, so `sh install.sh` from Git Bash
-should work, but nobody has tried it yet.
