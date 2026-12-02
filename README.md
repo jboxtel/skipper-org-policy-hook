@@ -29,9 +29,8 @@ else: the hook is plain JavaScript and runs on the Node.js that ships with the S
 need to install Python or Node.js yourself.
 
 ```sh
-git clone <this repo> skipper-org-policy-hook
-cd skipper-org-policy-hook
-sh install.sh
+git clone https://github.com/jboxtel/skipper-org-policy-hook
+cd skipper-org-policy-hook && sh install.sh
 ```
 
 (No git? Download the repo as a ZIP, unzip it, and run `sh install.sh` in that folder.)
